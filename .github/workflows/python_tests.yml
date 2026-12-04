@@ -8,7 +8,7 @@ run-name: "Python Tests (${{ github.head_ref || github.ref_name }})"
 #
 #   checks: >-
 #     [{"name":"ruff_lint","invoke":"tests.rufflint"},
-#      {"name":"pytest","invoke":"tests.pytest","node":"24","pre":"aws.cdk.ensure"}]
+#      {"name":"pytest","invoke":"tests.pytest","node":"26","pre":"aws.cdk.ensure"}]
 #
 # `node` (optional) sets up Node before the check; `pre` (optional) runs `invoke <pre>` first.
 
